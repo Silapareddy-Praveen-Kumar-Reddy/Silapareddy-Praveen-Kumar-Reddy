@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a8296,100:091519&height=150&text=Hi,%20I'm%20Silapareddy%20Praveen&fontSize=50&fontColor=61DAFB&fontAlignY=45&animation=twinkling&desc=Backend%20Engineer%20|%20Python%20|%20Node.js%20|%20Open%20Source&descSize=27&descAlignY=85&section=header" />
 
 
-🏫 **B.Tech CSE (Class of 2026) @ Vishnu Institute of Technology, Bhimavaram** *(CGPA: 7.82)*  
+🏫 **B.Tech CSE (Class of 2026) @ Vishnu Institute of Technology, Bhimavaram**  
 🎯 **Driven to create technology that makes life better!**  
 💡 **Backend-focused: APIs, event-driven systems, cloud, and open source.**  
 
